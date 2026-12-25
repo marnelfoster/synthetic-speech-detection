@@ -1,0 +1,5 @@
+source,actual,predicted_real,predicted_fake
+notebook,real,507,7
+notebook,fake,7,520
+paper,real,514,10
+paper,fake,6,511
